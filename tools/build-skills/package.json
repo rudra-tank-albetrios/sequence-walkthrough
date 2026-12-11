@@ -12,7 +12,7 @@
     "@swv/tool-kit": "*"
   },
   "devDependencies": {
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "rolldown": "^1.2.16"
   }
 }
